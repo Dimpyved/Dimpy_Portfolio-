@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dimpy Patel | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f1220;
+      --card: #171a2f;
+      --accent: #6c7cff;
+      --text: #e7e9ff;
+      --muted: #b6bbff;
+    }* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 10% -10%, #2b2f77, transparent), radial-gradient(800px 400px at 90% 10%, #3a1c5a, transparent), var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0 0 0.5rem;
+}
+
+header p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(108,124,255,0.18);
+  box-shadow: 0 0 0 rgba(108,124,255,0);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  box-shadow: 0 0 18px rgba(108,124,255,0.7);
+  transform: translateY(-2px);
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+section {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
+  padding: 1.5rem;
+}
+
+section h2 {
+  margin-top: 0;
+  color: var(--accent);
+  font-size: 1.4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 1rem;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.card h3 { margin: 0 0 0.25rem; }
+.card p { margin: 0; color: var(--muted); }
+
+ul {
+  padding-left: 1.1rem;
+  margin: 0.5rem 0 0;
+}
+
+footer {
+  position: relative;
+  text-align: center;
+  padding: 2rem 1.5rem 3rem;
+  color: var(--muted);
+}
+
+.tag {
+  display: inline-block;
+  margin: 0.25rem 0.25rem 0 0;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(108,124,255,0.15);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 520px) {
+  header { padding-top: 3rem; }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>Dimpy Patel</h1>
+    <p>11th‑grade student from India with a strong interest in theoretical physics, particularly quantum field theory and fundamental research.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>  <main><section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a high‑school student deeply interested in mathematical physics and modern theoretical frameworks. My long‑term goal is to pursue academic research in quantum field theory and related areas.
+  </p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>Higher Secondary Education (Class 11)</h3>
+    <p>India · Science Stream</p>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Physics / Mathematics Course</h3>
+      <p>Online Certification</p>
+    </div>
+    <div class="card">
+      <h3>Programming / STEM Workshop</h3>
+      <p>Online / School Program</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects & Activities</h2>
+  <ul>
+    <li>Self‑study of undergraduate‑level physics and mathematics</li>
+    <li>Problem solving in classical mechanics and electromagnetism</li>
+    <li>Exploring introductory quantum mechanics concepts</li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div>
+    <span class="tag">Mathematics</span>
+    <span class="tag">Physics</span>
+    <span class="tag">Problem Solving</span>
+    <span class="tag">Python (basic)</span>
+    <span class="tag">Scientific Writing</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: your.email@example.com</p>
+  <p>Location: India</p>
+</section>
+
+  </main>  <footer>
+    <p>© 2026 Dimpy Patel · Personal Academic Portfolio</p>
+  </footer></body>
+</html>
